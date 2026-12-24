@@ -1,0 +1,19 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="business-impact-analysis-scorer"
+version="1.0.0"
+description="Tier systems by RTO, RPO and revenue impact"
+readme="README.md"
+license={text="MIT"}
+authors=[{name="Sajid Hussain Raza", email="info@cyberlegends.org"}]
+requires-python=">=3.9"
+keywords=["bia", "business-continuity", "disaster-recovery", "grc", "resilience", "iso22301", "python"]
+
+[project.scripts]
+business-impact-analysis-scorer="business_impact_analysis_scorer.cli:main"
+
+[tool.setuptools.packages.find]
+where=["src"]
